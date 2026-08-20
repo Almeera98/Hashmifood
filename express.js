@@ -12,6 +12,9 @@ app.get('/About', (req, res) => res.sendFile(path.join(__dirname, 'About.html'))
 app.get('/Menu', (req, res) => res.sendFile(path.join(__dirname, 'Menu.html')));
 app.get('/feedback', (req, res) => res.sendFile(path.join(__dirname, 'feedback.html')));
 app.get('/location', (req, res) => res.sendFile(path.join(__dirname, 'location.html')));
+app.get('/references', (req, res) => res.sendFile(path.join(__dirname, 'references.html')));
+
+
 
 // Wildcard 404 Route (Har ghalt URL par yeh chalega - SAB SE AAKHIR MEIN)
 app.use((req, res) => {
